@@ -129,8 +129,8 @@ ContractRisk AI is engineered with lightweight local requirements: it runs smoot
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/contract-intelligence-system.git
-cd contract-intelligence-system
+git clone https://github.com/ronak-jat/ContractRisk-AI
+cd ContractRisk-AI
 
 # Create and activate a Python virtual environment
 python -m venv venv
