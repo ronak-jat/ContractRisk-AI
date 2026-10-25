@@ -1,0 +1,235 @@
+[
+  {
+    "comparison_id": "comp_01_auto_renewal_notice_extended",
+    "description": "Auto-renewal cancellation deadline extended from risky 15 days to standard 60 days",
+    "original_text": "--- Page 1 ---\nMASTER SUBSCRIPTION AGREEMENT\nSection 1. Platform Services. Vendor provides cloud platform access.\nSection 2. Fees and Billing. Fees are billed annually in advance.\nSection 3. Term and Renewal. This Agreement shall automatically renew for successive one-year terms unless either party gives written notice of cancellation at least fifteen (15) days prior to the expiration of the current term.\nSection 4. Governing Law. This agreement is governed by the laws of Delaware.",
+    "revised_text": "--- Page 1 ---\nMASTER SUBSCRIPTION AGREEMENT\nSection 1. Platform Services. Vendor provides cloud platform access.\nSection 2. Fees and Billing. Fees are billed annually in advance.\nSection 3. Term and Renewal. This Agreement shall automatically renew for successive one-year terms unless either party gives written notice of cancellation at least sixty (60) days prior to the expiration of the current term.\nSection 4. Governing Law. This agreement is governed by the laws of Delaware.",
+    "expected_clause_alignments": [
+      {
+        "heading_match": "Platform Services",
+        "expected_change": "unchanged"
+      },
+      {
+        "heading_match": "Fees and Billing",
+        "expected_change": "unchanged"
+      },
+      {
+        "heading_match": "Term and Renewal",
+        "expected_change": "modified",
+        "substantive_diff": "Notice period changed: 15 days -> 60 days"
+      },
+      {
+        "heading_match": "Governing Law",
+        "expected_change": "unchanged"
+      }
+    ],
+    "expected_risk_diffs": [
+      {
+        "finding_type": "auto_renewal_short_notice",
+        "expected_risk_change": "removed",
+        "description": "15-day auto-renewal risk is resolved by extending notice window to 60 days"
+      }
+    ]
+  },
+  {
+    "comparison_id": "comp_02_unlimited_liability_capped",
+    "description": "Explicit unlimited liability replaced with a commercial $500,000 aggregate cap",
+    "original_text": "--- Page 1 ---\nCONSULTING SERVICES AGREEMENT\nSection 1. Scope of Work. Consultant will provide enterprise architecture consulting.\nSection 8. Limitation of Liability. In no event shall Consultant's total aggregate liability be subject to any limit or liability cap under this agreement.\nSection 9. Dispute Resolution. Disputes submitted to arbitration in New York.",
+    "revised_text": "--- Page 1 ---\nCONSULTING SERVICES AGREEMENT\nSection 1. Scope of Work. Consultant will provide enterprise architecture consulting.\nSection 8. Limitation of Liability. Consultant's total aggregate liability under this agreement shall be capped at $500,000.\nSection 9. Dispute Resolution. Disputes submitted to arbitration in New York.",
+    "expected_clause_alignments": [
+      {
+        "heading_match": "Scope of Work",
+        "expected_change": "unchanged"
+      },
+      {
+        "heading_match": "Limitation of Liability",
+        "expected_change": "modified",
+        "substantive_diff": "Unlimited liability replaced with $500,000 cap"
+      },
+      {
+        "heading_match": "Dispute Resolution",
+        "expected_change": "unchanged"
+      }
+    ],
+    "expected_risk_diffs": [
+      {
+        "finding_type": "unlimited_liability",
+        "expected_risk_change": "removed",
+        "description": "Critical unlimited liability is removed by introducing $500,000 cap"
+      }
+    ]
+  },
+  {
+    "comparison_id": "comp_03_uncapped_indemnity_introduced",
+    "description": "General liability cap revised to introduce uncapped supplier indemnity obligations",
+    "original_text": "--- Page 1 ---\nSOFTWARE DISTRIBUTION AGREEMENT\nSection 1. Territory and Products. Territory includes North America.\nSection 7. Indemnification. Supplier agrees to defend, indemnify, and hold harmless Distributor against any and all claims, losses, and damages arising out of IP infringement.\nSection 8. Limitation of Liability. Each party's total aggregate liability arising out of this agreement shall not exceed $100,000.\nSection 9. Termination. Either party may terminate with 30 days notice.",
+    "revised_text": "--- Page 1 ---\nSOFTWARE DISTRIBUTION AGREEMENT\nSection 1. Territory and Products. Territory includes North America.\nSection 7. Indemnification. Supplier agrees to defend, indemnify, and hold harmless Distributor against any and all claims, losses, and damages without limitation arising out of IP infringement.\nSection 8. Limitation of Liability. Each party's total aggregate liability shall not exceed $100,000.\nSection 9. Termination. Either party may terminate with 30 days notice.",
+    "expected_clause_alignments": [
+      {
+        "heading_match": "Territory and Products",
+        "expected_change": "unchanged"
+      },
+      {
+        "heading_match": "Indemnification",
+        "expected_change": "modified"
+      },
+      {
+        "heading_match": "Limitation of Liability",
+        "expected_change": "modified"
+      },
+      {
+        "heading_match": "Termination",
+        "expected_change": "unchanged"
+      }
+    ],
+    "expected_risk_diffs": [
+      {
+        "finding_type": "cross_clause_liability_indemnity_mismatch",
+        "expected_risk_change": "modified_severity",
+        "description": "Liability-indemnity conflict escalates from medium to critical when indemnity is expressly uncapped"
+      }
+    ]
+  },
+  {
+    "comparison_id": "comp_04_security_incident_notification_added",
+    "description": "Security incident reporting obligation newly added to a cloud hosting agreement",
+    "original_text": "--- Page 1 ---\nCLOUD HOSTING AGREEMENT\nSection 1. Hosting Services. Provider operates data center infrastructure.\nSection 2. Service Levels. 99.9% uptime target.\nSection 3. Fees. Monthly recurring fees.\nSection 4. Confidentiality. Standard non-disclosure obligations.",
+    "revised_text": "--- Page 1 ---\nCLOUD HOSTING AGREEMENT\nSection 1. Hosting Services. Provider operates data center infrastructure.\nSection 2. Service Levels. 99.9% uptime target.\nSection 3. Fees. Monthly recurring fees.\nSection 4. Confidentiality. Standard non-disclosure obligations.\nSection 5. Incident Notification. Provider shall notify Customer in writing within 48 hours of any confirmed security incident or data breach.",
+    "expected_clause_alignments": [
+      {
+        "heading_match": "Incident Notification",
+        "expected_change": "added"
+      }
+    ],
+    "expected_risk_diffs": [
+      {
+        "finding_type": "security_incident_notification",
+        "expected_risk_change": "modified_severity",
+        "description": "Missing notification obligation (high risk) resolved to compliant 48-hour deadline (low risk)"
+      }
+    ]
+  },
+  {
+    "comparison_id": "comp_05_reordered_and_renumbered_clauses",
+    "description": "Substantive clauses reordered and renumbered without text changes",
+    "original_text": "--- Page 1 ---\nOPERATIONAL SERVICES CONTRACT\nSection 1. Scope. Provider performs facilities maintenance.\nSection 2. Invoicing. Invoices payable net 30.\nSection 3. Governing Law. This agreement is governed by the laws of California.\nSection 4. Independent Contractor. Relationship is that of independent contractors.",
+    "revised_text": "--- Page 1 ---\nOPERATIONAL SERVICES CONTRACT\nSection 1. Scope. Provider performs facilities maintenance.\nSection 2. Governing Law. This agreement is governed by the laws of California.\nSection 3. Invoicing. Invoices payable net 30.\nSection 4. Independent Contractor. Relationship is that of independent contractors.",
+    "expected_clause_alignments": [
+      {
+        "heading_match": "Scope",
+        "expected_change": "unchanged"
+      },
+      {
+        "heading_match": "Governing Law",
+        "expected_change": "unchanged",
+        "expected_reordered": true
+      },
+      {
+        "heading_match": "Invoicing",
+        "expected_change": "unchanged",
+        "expected_reordered": true
+      },
+      {
+        "heading_match": "Independent Contractor",
+        "expected_change": "unchanged"
+      }
+    ],
+    "expected_risk_diffs": []
+  },
+  {
+    "comparison_id": "comp_06_unilateral_short_termination_resolved",
+    "description": "Unilateral termination without cause replaced with bilateral cause-based termination",
+    "original_text": "--- Page 1 ---\nPLATFORM PARTNERSHIP AGREEMENT\nSection 1. Partnership Scope. Co-marketing and API integration.\nSection 6. Termination for Convenience. Provider may terminate this agreement at any time without cause upon ten (10) days prior written notice to Partner.\nSection 7. Surviving Provisions. Confidentiality survives termination.",
+    "revised_text": "--- Page 1 ---\nPLATFORM PARTNERSHIP AGREEMENT\nSection 1. Partnership Scope. Co-marketing and API integration.\nSection 6. Termination for Convenience. Either party may terminate this agreement for material breach upon sixty (60) days prior written notice to the other party.\nSection 7. Surviving Provisions. Confidentiality survives termination.",
+    "expected_clause_alignments": [
+      {
+        "heading_match": "Partnership Scope",
+        "expected_change": "unchanged"
+      },
+      {
+        "heading_match": "Termination for Convenience",
+        "expected_change": "modified"
+      },
+      {
+        "heading_match": "Surviving Provisions",
+        "expected_change": "unchanged"
+      }
+    ],
+    "expected_risk_diffs": [
+      {
+        "finding_type": "unilateral_termination",
+        "expected_risk_change": "removed",
+        "description": "Unilateral termination at any time without cause is resolved"
+      }
+    ]
+  },
+  {
+    "comparison_id": "comp_07_discretionary_defense_to_broad_indemnity",
+    "description": "Discretionary defense option replaced with mandatory broad defense and hold harmless",
+    "original_text": "--- Page 1 ---\nTECHNOLOGY LICENSE AGREEMENT\nSection 1. Grant of License. Licensor grants non-exclusive license.\nSection 4. Patent Claims. Licensor may, in its sole discretion, defend Licensee against patent infringement suits.\nSection 5. Warranties. As-is basis without warranties.",
+    "revised_text": "--- Page 1 ---\nTECHNOLOGY LICENSE AGREEMENT\nSection 1. Grant of License. Licensor grants non-exclusive license.\nSection 4. Patent Claims. Licensor shall defend, indemnify, and hold harmless Licensee against any and all claims, losses, and damages arising from infringement.\nSection 5. Warranties. As-is basis without warranties.",
+    "expected_clause_alignments": [
+      {
+        "heading_match": "Grant of License",
+        "expected_change": "unchanged"
+      },
+      {
+        "heading_match": "Patent Claims",
+        "expected_change": "modified"
+      },
+      {
+        "heading_match": "Warranties",
+        "expected_change": "unchanged"
+      }
+    ],
+    "expected_risk_diffs": [
+      {
+        "finding_type": "broad_indemnity",
+        "expected_risk_change": "introduced",
+        "description": "Broad indemnification obligation introduced from discretionary defense"
+      }
+    ]
+  },
+  {
+    "comparison_id": "comp_08_confidentiality_definition_expanded",
+    "description": "Confidential Information definition expanded from marked writing to all disclosed material",
+    "original_text": "--- Page 1 ---\nNON-DISCLOSURE AGREEMENT\nSection 1. Purpose. Evaluation of commercial partnership.\nSection 2. Confidential Information. Confidential Information means technical information in writing marked as confidential at time of disclosure.\nSection 3. Term. Obligations continue for two years.",
+    "revised_text": "--- Page 1 ---\nNON-DISCLOSURE AGREEMENT\nSection 1. Purpose. Evaluation of commercial partnership.\nSection 2. Confidential Information. Confidential Information means all non-public information disclosed in any form, whether or not marked as confidential, including customer lists and pricing.\nSection 3. Term. Obligations continue for two years.",
+    "expected_clause_alignments": [
+      {
+        "heading_match": "Purpose",
+        "expected_change": "unchanged"
+      },
+      {
+        "heading_match": "Confidential Information",
+        "expected_change": "modified"
+      },
+      {
+        "heading_match": "Term",
+        "expected_change": "unchanged"
+      }
+    ],
+    "expected_risk_diffs": []
+  },
+  {
+    "comparison_id": "comp_09_liability_cap_carveout_added",
+    "description": "General liability cap amended with express carveouts for gross negligence and willful misconduct",
+    "original_text": "--- Page 1 ---\nMANAGED SERVICES CONTRACT\nSection 1. Services. Remote monitoring and support.\nSection 5. Limitation of Liability. Each party's aggregate liability shall not exceed $50,000.\nSection 6. Force Majeure. Neither party liable for acts of god.",
+    "revised_text": "--- Page 1 ---\nMANAGED SERVICES CONTRACT\nSection 1. Services. Remote monitoring and support.\nSection 5. Limitation of Liability. Each party's aggregate liability shall not exceed $50,000; provided that claims arising from gross negligence or willful misconduct shall be excluded from this limitation.\nSection 6. Force Majeure. Neither party liable for acts of god.",
+    "expected_clause_alignments": [
+      {
+        "heading_match": "Services",
+        "expected_change": "unchanged"
+      },
+      {
+        "heading_match": "Limitation of Liability",
+        "expected_change": "modified"
+      },
+      {
+        "heading_match": "Force Majeure",
+        "expected_change": "unchanged"
+      }
+    ],
+    "expected_risk_diffs": []
+  }
+]

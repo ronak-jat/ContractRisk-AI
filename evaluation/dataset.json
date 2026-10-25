@@ -1,0 +1,455 @@
+[
+  {
+    "id": "eval_cls_01_service_confidentiality_only",
+    "title": "Service Agreement with Confidentiality Clause (Negative NDA)",
+    "category_focus": "classification",
+    "difficulty": "difficult",
+    "is_positive_case": false,
+    "represented_party": "Customer",
+    "assumptions": "User is Customer reviewing a standard master services agreement.",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AGREEMENT\nThis Master Services Agreement is entered into between TechConsulting Group (\"Provider\") and Global Retail Corp (\"Customer\").\n1. Services: Provider shall render software engineering and implementation services described in attached Statements of Work.\n2. Invoicing: Customer shall pay undisputed professional fees within forty-five (45) days of invoice date.\n3. Confidentiality: Each party agrees to maintain in strict confidence all proprietary technical information disclosed hereunder.\nThis obligation shall remain in effect during the term and for three (3) years post-termination.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [],
+    "negative_risk_types": ["unlimited_liability", "broad_indemnity", "unilateral_termination"]
+  },
+  {
+    "id": "eval_cls_02_service_ip_grant_only",
+    "title": "Service Agreement with Standard Deliverable License (Negative Licensing)",
+    "category_focus": "classification",
+    "difficulty": "difficult",
+    "is_positive_case": false,
+    "represented_party": "Customer",
+    "assumptions": "Standard deliverable ownership with pre-existing tool license.",
+    "contract_text": "--- Page 1 ---\nPROFESSIONAL SERVICES AGREEMENT\nThis Agreement is between DevAgency LLC (\"Provider\") and MediaWorks Inc (\"Customer\").\n1. Deliverables: Provider shall develop custom front-end applications as defined in Project Milestones.\n2. IP Rights: Customer owns all deliverables upon full payment. Provider grants Customer a non-exclusive license to use Provider's pre-existing code libraries embedded in deliverables solely for operating the software.\n3. Term: The term of this agreement shall continue until project completion.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [],
+    "negative_risk_types": ["ip_transfer"]
+  },
+  {
+    "id": "eval_cls_03_genuine_mixed_purpose",
+    "title": "Dual-Titled Master Services and Software Licensing Agreement",
+    "category_focus": "classification",
+    "difficulty": "standard",
+    "is_positive_case": true,
+    "represented_party": "Licensee",
+    "assumptions": "Genuine mixed commercial arrangement with professional services and active seat licensing.",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AND INTELLECTUAL PROPERTY LICENSING AGREEMENT\nThis Agreement is between CloudCore Inc (\"Licensor/Provider\") and FinTech Holdings (\"Customer/Licensee\").\n1. Consulting Services: Provider shall perform enterprise integration and cloud onboarding.\n2. Software License: Licensor grants Licensee an enterprise software license to access Licensor's proprietary predictive engine.\n3. Royalties: Licensee shall pay annual licensing fees and seat-based royalties per active user as outlined in Schedule B.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": ["licensing"],
+    "expected_risks": [],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_auto_01_positive_short_notice",
+    "title": "Auto-Renewal with 15-Day Short Notice Window",
+    "category_focus": "auto_renewal_short_notice",
+    "difficulty": "standard",
+    "is_positive_case": true,
+    "represented_party": "Customer",
+    "assumptions": "Customer risks unintended renewal lock-in due to narrow 15-day cancellation window.",
+    "contract_text": "--- Page 1 ---\nSERVICE LEVEL AGREEMENT\nSection 4. Term and Renewal. This Agreement shall automatically renew for successive one-year terms unless either party gives written notice of cancellation at least fifteen (15) days prior to the expiration of the then-current term.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "auto_renewal_short_notice",
+        "expected_severity": "medium",
+        "evidence_substring": "automatically renew for successive one-year terms unless either party gives written notice of cancellation at least fifteen (15) days",
+        "context_dependent": true
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_auto_02_negative_long_notice",
+    "title": "Renewal Requiring 90 Days Mutual Advance Notice (Clean)",
+    "category_focus": "auto_renewal_short_notice",
+    "difficulty": "standard",
+    "is_positive_case": false,
+    "represented_party": "Customer",
+    "assumptions": "Generous 90-day notification period allows ample operational decision-making.",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AGREEMENT\nSection 4. Term. The initial term is two (2) years. The agreement may be renewed for subsequent terms only upon mutual written agreement executed at least ninety (90) days prior to the expiration date.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [],
+    "negative_risk_types": ["auto_renewal_short_notice"]
+  },
+  {
+    "id": "eval_liab_01_positive_unlimited_liability",
+    "title": "Express Unlimited Liability Imposed on Vendor",
+    "category_focus": "unlimited_liability",
+    "difficulty": "standard",
+    "is_positive_case": true,
+    "represented_party": "Provider",
+    "assumptions": "Representing Provider who faces unbounded financial liability.",
+    "contract_text": "--- Page 1 ---\nVENDOR SERVICES AGREEMENT\nSection 9. Liability. Provider shall have unlimited liability for all damages, claims, and losses arising out of or related to this Agreement, whether in contract, tort, or warranty.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "unlimited_liability",
+        "expected_severity": "critical",
+        "evidence_substring": "unlimited liability for all damages, claims, and losses",
+        "context_dependent": false
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_liab_02_negative_capped_liability",
+    "title": "Standard Commercial Aggregate Liability Cap (Clean)",
+    "category_focus": "unlimited_liability",
+    "difficulty": "standard",
+    "is_positive_case": false,
+    "represented_party": "Provider",
+    "assumptions": "Standard 1x annual fee aggregate limitation.",
+    "contract_text": "--- Page 1 ---\nSOFTWARE SERVICES AGREEMENT\nSection 9. Limitation of Liability. The total aggregate liability of either party arising out of this Agreement shall be limited to the fees paid under this Agreement in the twelve (12) months preceding the incident.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [],
+    "negative_risk_types": ["unlimited_liability"]
+  },
+  {
+    "id": "eval_ind_01_broad_uncapped",
+    "title": "Broad Indemnification Expressly Excluded from Liability Caps",
+    "category_focus": "broad_indemnity",
+    "difficulty": "difficult",
+    "is_positive_case": true,
+    "represented_party": "Unknown",
+    "assumptions": "Role unknown; indemnity clause is expressly carved out of liability limitations.",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AGREEMENT\nSection 8. Indemnification. Supplier agrees to defend, indemnify, and hold harmless Customer against any and all claims, losses, and damages.\nSection 9. Limitation of Liability. Total aggregate liability is capped at $50,000; provided, however, that Supplier's indemnity obligations under Section 8 shall not be subject to any liability cap.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "broad_indemnity",
+        "expected_severity": "critical",
+        "evidence_substring": "Supplier agrees to defend, indemnify, and hold harmless Customer against any and all claims, losses, and damages",
+        "context_dependent": true
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_ind_02_indemnity_subject_to_general_cap",
+    "title": "Broad Indemnification Bounded by General Liability Limitation",
+    "category_focus": "broad_indemnity",
+    "difficulty": "difficult",
+    "is_positive_case": true,
+    "represented_party": "Unknown",
+    "assumptions": "Contract has a general liability cap elsewhere and indemnity is not carved out.",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AGREEMENT\nSection 8. Indemnification. Supplier agrees to defend, indemnify, and hold harmless Customer against any and all claims, losses, and damages.\nSection 11. Limitation of Liability. The aggregate liability of either party under this agreement shall not exceed the fees paid in the prior 12 months.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "broad_indemnity",
+        "expected_severity": "medium",
+        "evidence_substring": "Supplier agrees to defend, indemnify, and hold harmless Customer against any and all claims, losses, and damages",
+        "context_dependent": true
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_ind_03_indemnity_no_cap_in_provisions",
+    "title": "Broad Indemnification with No Applicable Cap Identified in Text",
+    "category_focus": "broad_indemnity",
+    "difficulty": "difficult",
+    "is_positive_case": true,
+    "represented_party": "Unknown",
+    "assumptions": "Reviewed text contains no limitation of liability; system must report 'No applicable cap identified in the reviewed provisions'.",
+    "contract_text": "--- Page 1 ---\nCONSULTING SERVICES AGREEMENT\nSection 7. Indemnification. Consultant shall indemnify, defend, and hold harmless Company from any and all liabilities, losses, costs, and settlements arising from Consultant's acts or omissions.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "broad_indemnity",
+        "expected_severity": "high",
+        "evidence_substring": "Consultant shall indemnify, defend, and hold harmless Company from any and all liabilities, losses, costs, and settlements",
+        "context_dependent": true
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_term_01_unilateral_termination_positive",
+    "title": "One-Sided Unilateral Termination Without Cause",
+    "category_focus": "unilateral_termination",
+    "difficulty": "standard",
+    "is_positive_case": true,
+    "represented_party": "Customer",
+    "assumptions": "Provider holds the unilateral right to terminate immediately without cause.",
+    "contract_text": "--- Page 1 ---\nSERVICE AGREEMENT\nSection 6. Termination. Provider may terminate this agreement at any time without cause upon delivering written notice to Customer.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "unilateral_termination",
+        "expected_severity": "medium",
+        "evidence_substring": "terminate this agreement at any time without cause",
+        "context_dependent": false
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_term_02_mutual_termination_negative",
+    "title": "Mutual Termination for Material Breach Only (Clean)",
+    "category_focus": "unilateral_termination",
+    "difficulty": "standard",
+    "is_positive_case": false,
+    "represented_party": "Customer",
+    "assumptions": "Balanced termination clause requiring cause and cure period.",
+    "contract_text": "--- Page 1 ---\nSERVICE AGREEMENT\nSection 6. Termination. Either party may terminate this Agreement only in the event of a material breach by the other party that remains uncured for thirty (30) days following written notice.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [],
+    "negative_risk_types": ["unilateral_termination"]
+  },
+  {
+    "id": "eval_ip_01_broad_ip_assignment_positive",
+    "title": "Overreaching Background IP Assignment in Contractor Agreement",
+    "category_focus": "ip_transfer",
+    "difficulty": "standard",
+    "is_positive_case": true,
+    "represented_party": "Contractor",
+    "assumptions": "Representing Contractor whose pre-existing background IP is claimed by Client.",
+    "contract_text": "--- Page 1 ---\nINDEPENDENT CONTRACTOR AGREEMENT\nSection 5. Intellectual Property Assignment. Contractor hereby assigns all intellectual property rights, inventions, proprietary tools, and prior background creations to Client without limitation or reservation.",
+    "expected_primary_type": "contractor",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "ip_transfer",
+        "expected_severity": "high",
+        "evidence_substring": "assigns all intellectual property rights, inventions, proprietary tools",
+        "context_dependent": false
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_ip_02_standard_ip_carveout_negative",
+    "title": "Deliverable Assignment with Clear Pre-Existing IP Retention (Clean)",
+    "category_focus": "ip_transfer",
+    "difficulty": "difficult",
+    "is_positive_case": false,
+    "represented_party": "Contractor",
+    "assumptions": "Standard balanced IP clause protecting Contractor background tools.",
+    "contract_text": "--- Page 1 ---\nINDEPENDENT CONTRACTOR AGREEMENT\nSection 5. Work Product. Client owns all custom deliverables created specifically for Client. Contractor expressly retains full ownership in its pre-existing tools, libraries, and frameworks, granting Client a non-exclusive license for use.",
+    "expected_primary_type": "contractor",
+    "expected_secondary_types": [],
+    "expected_risks": [],
+    "negative_risk_types": ["ip_transfer"]
+  },
+  {
+    "id": "eval_ret_01_indefinite_data_retention_positive",
+    "title": "Indefinite Data Retention Permitted Post-Termination",
+    "category_focus": "data_retention_risk",
+    "difficulty": "standard",
+    "is_positive_case": true,
+    "represented_party": "Customer",
+    "assumptions": "Privacy risk: vendor may retain customer records indefinitely.",
+    "contract_text": "--- Page 1 ---\nDATA PROCESSING SERVICES AGREEMENT\nSection 7. Data Handling. Vendor shall have the right to retain customer data indefinitely in archival copies without any time limit following termination of services.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "data_retention_risk",
+        "expected_severity": "high",
+        "evidence_substring": "retain customer data indefinitely in archival copies without any time limit",
+        "context_dependent": false
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_ret_02_scheduled_data_destruction_negative",
+    "title": "Strict 30-Day Data Destruction Schedule (Clean)",
+    "category_focus": "data_retention_risk",
+    "difficulty": "standard",
+    "is_positive_case": false,
+    "represented_party": "Customer",
+    "assumptions": "Compliant data lifecycle with defined deletion timeline.",
+    "contract_text": "--- Page 1 ---\nDATA PROTECTION SERVICES ADDENDUM\nSection 7. Deletion of Data. Within thirty (30) days following termination, Vendor shall permanently delete and certify destruction of all customer personal data from all production and backup systems.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [],
+    "negative_risk_types": ["data_retention_risk"]
+  },
+  {
+    "id": "eval_sec_01_missing_notification_positive",
+    "title": "Cloud Data Agreement Missing Incident Notification Clause",
+    "category_focus": "security_incident_notification",
+    "difficulty": "difficult",
+    "is_positive_case": true,
+    "represented_party": "Customer",
+    "assumptions": "Contract processes customer data but completely omits security incident reporting.",
+    "contract_text": "--- Page 1 ---\nCLOUD HOSTING AND CUSTOMER DATA SERVICES AGREEMENT\n1. Hosting: Provider shall host Customer application and customer data on dedicated server clusters.\n2. Security: Provider shall implement technical security safeguards according to industry standards.\n3. Billing: Invoices are rendered monthly in arrears.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "security_incident_notification",
+        "expected_severity": "high",
+        "evidence_substring": "No security incident notification obligation identified",
+        "notification_tier": "no_obligation",
+        "context_dependent": true
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_sec_02_obligation_without_deadline_positive",
+    "title": "Incident Notification Required 'Promptly' Without Defined Deadline",
+    "category_focus": "security_incident_notification",
+    "difficulty": "difficult",
+    "is_positive_case": true,
+    "represented_party": "Customer",
+    "assumptions": "Obligation exists but relies on subjective 'promptly' standard.",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AND DATA HOSTING AGREEMENT\nSection 8. Security Breach. Provider shall notify Customer promptly of any confirmed security incident or data breach affecting Customer systems.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "security_incident_notification",
+        "expected_severity": "medium",
+        "evidence_substring": "notify Customer promptly of any confirmed security incident or data breach",
+        "notification_tier": "obligation_without_deadline",
+        "context_dependent": true
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_sec_03_defined_deadline_satisfactory",
+    "title": "Incident Notification with 48-Hour Express Deadline (Tier 3)",
+    "category_focus": "security_incident_notification",
+    "difficulty": "standard",
+    "is_positive_case": true,
+    "represented_party": "Customer",
+    "assumptions": "Stipulates 48-hour deadline meeting commercial negotiation targets.",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AND SECURITY ADDENDUM\nSection 8. Incident Notification. Provider shall notify Customer in writing within 48 hours of discovering any security incident or unauthorized access to customer data.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "security_incident_notification",
+        "expected_severity": "low",
+        "evidence_substring": "notify Customer in writing within 48 hours of discovering any security incident",
+        "notification_tier": "obligation_with_deadline",
+        "context_dependent": true
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_law_01_indian_law_context_dependent",
+    "title": "Indian Law and Courts of Mumbai (Low Severity, Context-Dependent)",
+    "category_focus": "unfavorable_jurisdiction",
+    "difficulty": "difficult",
+    "is_positive_case": true,
+    "represented_party": "Unknown",
+    "assumptions": "Indian law is not inherently unfavorable; should be Low severity and labeled Context-Dependent with missing context explained.",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AGREEMENT\nSECTION 12: GOVERNING LAW AND DISPUTE RESOLUTION\nThis Agreement shall be governed by the laws of India. The courts in Mumbai shall have jurisdiction to settle any dispute.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "unfavorable_jurisdiction",
+        "expected_severity": "low",
+        "evidence_substring": "governed by the laws of India",
+        "context_dependent": true,
+        "is_unfavorable": false
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_law_02_remote_offshore_forum_positive",
+    "title": "Unilateral Remote Offshore Forum Selection (Demonstrably Inconvenient)",
+    "category_focus": "unfavorable_jurisdiction",
+    "difficulty": "difficult",
+    "is_positive_case": true,
+    "represented_party": "Customer",
+    "assumptions": "Designates Cayman Islands with unilateral right to bring action.",
+    "contract_text": "--- Page 1 ---\nDISPUTE FORUM\nThis Agreement shall be governed by the laws of the Cayman Islands. Provider shall have the exclusive right to bring action in any court, while Customer may only file in the courts of George Town, Cayman Islands.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "unfavorable_jurisdiction",
+        "expected_severity": "medium",
+        "evidence_substring": "governed by the laws of the Cayman Islands",
+        "context_dependent": true,
+        "is_unfavorable": true
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_edge_01_conflicting_provisions",
+    "title": "Conflicting Termination Provisions Across Clauses",
+    "category_focus": "unilateral_termination",
+    "difficulty": "difficult",
+    "is_positive_case": true,
+    "represented_party": "Customer",
+    "assumptions": "Clause 4 specifies mutual 60-day notice, but Clause 14 overrides with unilateral immediate termination.",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AGREEMENT\nSection 4. Term. The initial term is one year. Either party may terminate with 60 days advance written notice.\n---\nSection 14. Special Terms. Notwithstanding Section 4, Provider may terminate this agreement at any time without cause upon 24 hours notice.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "unilateral_termination",
+        "expected_severity": "medium",
+        "evidence_substring": "terminate this agreement at any time without cause upon 24 hours notice",
+        "context_dependent": false
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_edge_02_ocr_noisy_text",
+    "title": "OCR Scanning Artifacts in Indemnification Clause",
+    "category_focus": "broad_indemnity",
+    "difficulty": "ocr_noisy",
+    "is_positive_case": true,
+    "represented_party": "Unknown",
+    "assumptions": "Contract text contains slight OCR scanning noise; evidence matching must identify substring and offsets accurately.",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AGREEMENT\nSection 8. Indemnification Clause.\nSupplier agrees to defend, indemnify, and hold harmless Customer against any and all claims, losses, and damages arising out of performance.\nNo cap is stated herein.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "broad_indemnity",
+        "expected_severity": "high",
+        "evidence_substring": "Supplier agrees to defend, indemnify, and hold harmless Customer against any and all claims, losses, and damages",
+        "context_dependent": true
+      }
+    ],
+    "negative_risk_types": []
+  },
+  {
+    "id": "eval_edge_03_external_agreement_reference",
+    "title": "Reference to External Terms of Service URL (Missing Local Cap)",
+    "category_focus": "broad_indemnity",
+    "difficulty": "difficult",
+    "is_positive_case": true,
+    "represented_party": "Unknown",
+    "assumptions": "Provisions refer to unattached external URL for terms and limitations.",
+    "contract_text": "--- Page 1 ---\nCLOUD ORDER FORM\nAll professional services are governed by the Enterprise Terms of Service hosted at https://cloud.example.com/legal/tos.\nCustomer agrees to defend, indemnify, and hold harmless Provider against all claims and damages.",
+    "expected_primary_type": "service",
+    "expected_secondary_types": [],
+    "expected_risks": [
+      {
+        "finding_type": "broad_indemnity",
+        "expected_severity": "high",
+        "evidence_substring": "Customer agrees to defend, indemnify, and hold harmless Provider against all claims and damages",
+        "context_dependent": true
+      }
+    ],
+    "negative_risk_types": []
+  }
+]

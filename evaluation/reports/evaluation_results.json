@@ -1,0 +1,2896 @@
+{
+  "framework_version": "v1.0.0",
+  "evaluated_at": "2026-10-25T05:52:11.013623Z",
+  "dataset_version": "v1.0.0",
+  "total_test_cases": 24,
+  "classification_metrics": {
+    "total_contracts": 24,
+    "primary_correct": 24,
+    "primary_accuracy": 100.0,
+    "mixed_purpose_total": 1,
+    "mixed_purpose_correct": 1,
+    "mixed_purpose_accuracy": 100.0,
+    "negative_classification_tests": 2,
+    "negative_classification_passed": 2,
+    "negative_classification_accuracy": 100.0
+  },
+  "overall_risk_precision": 1.0,
+  "overall_risk_recall": 0.875,
+  "overall_risk_f1": 0.9333,
+  "total_true_positives": 14,
+  "total_false_positives": 0,
+  "total_false_negatives": 2,
+  "overall_severity_agreement_rate": 100.0,
+  "category_metrics": {
+    "auto_renewal_short_notice": {
+      "category": "auto_renewal_short_notice",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "severity_matches": 1,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 100.0
+    },
+    "unlimited_liability": {
+      "category": "unlimited_liability",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "severity_matches": 1,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 100.0
+    },
+    "broad_indemnity": {
+      "category": "broad_indemnity",
+      "true_positives": 3,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1_score": 0.75,
+      "severity_matches": 3,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 100.0
+    },
+    "unilateral_termination": {
+      "category": "unilateral_termination",
+      "true_positives": 2,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "severity_matches": 2,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 100.0
+    },
+    "ip_transfer": {
+      "category": "ip_transfer",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "severity_matches": 1,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 100.0
+    },
+    "data_retention_risk": {
+      "category": "data_retention_risk",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "severity_matches": 1,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 100.0
+    },
+    "security_incident_notification": {
+      "category": "security_incident_notification",
+      "true_positives": 3,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "severity_matches": 3,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 100.0
+    },
+    "unfavorable_jurisdiction": {
+      "category": "unfavorable_jurisdiction",
+      "true_positives": 2,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "severity_matches": 2,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 100.0
+    },
+    "automatic_price_increase": {
+      "category": "automatic_price_increase",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "severity_matches": 0,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 0.0
+    },
+    "non_compete_overreach": {
+      "category": "non_compete_overreach",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "severity_matches": 0,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 0.0
+    },
+    "force_majeure_imbalance": {
+      "category": "force_majeure_imbalance",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "severity_matches": 0,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 0.0
+    },
+    "cross_clause_liability_indemnity_mismatch": {
+      "category": "cross_clause_liability_indemnity_mismatch",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "severity_matches": 0,
+      "severity_mismatches": 0,
+      "severity_agreement_rate": 0.0
+    }
+  },
+  "evidence_integrity": {
+    "total_findings_evaluated": 16,
+    "exact_substring_matches": 16,
+    "substring_match_rate": 100.0,
+    "valid_character_offsets": 16,
+    "offset_validity_rate": 100.0,
+    "valid_page_mappings": 16,
+    "page_mapping_rate": 100.0,
+    "unverified_findings_count": 0
+  },
+  "case_results": [
+    {
+      "case_id": "eval_cls_01_service_confidentiality_only",
+      "title": "Service Agreement with Confidentiality Clause (Negative NDA)",
+      "category_focus": "classification",
+      "difficulty": "difficult",
+      "is_positive_case": false,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": true,
+        "neg_cls_passed": true
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [],
+      "evidence_stats": {
+        "total_findings": 0,
+        "substring_matches": 0,
+        "offset_matches": 0,
+        "page_matches": 0
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_cls_02_service_ip_grant_only",
+      "title": "Service Agreement with Standard Deliverable License (Negative Licensing)",
+      "category_focus": "classification",
+      "difficulty": "difficult",
+      "is_positive_case": false,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": true,
+        "neg_cls_passed": true
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [],
+      "evidence_stats": {
+        "total_findings": 0,
+        "substring_matches": 0,
+        "offset_matches": 0,
+        "page_matches": 0
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_cls_03_genuine_mixed_purpose",
+      "title": "Dual-Titled Master Services and Software Licensing Agreement",
+      "category_focus": "classification",
+      "difficulty": "standard",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [
+          "licensing"
+        ],
+        "predicted_secondary": [
+          "licensing"
+        ],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [],
+      "evidence_stats": {
+        "total_findings": 0,
+        "substring_matches": 0,
+        "offset_matches": 0,
+        "page_matches": 0
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_auto_01_positive_short_notice",
+      "title": "Auto-Renewal with 15-Day Short Notice Window",
+      "category_focus": "auto_renewal_short_notice",
+      "difficulty": "standard",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "auto_renewal_short_notice",
+          "matched": true,
+          "predicted_severity": "medium",
+          "expected_severity": "medium",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_auto_02_negative_long_notice",
+      "title": "Renewal Requiring 90 Days Mutual Advance Notice (Clean)",
+      "category_focus": "auto_renewal_short_notice",
+      "difficulty": "standard",
+      "is_positive_case": false,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [],
+      "evidence_stats": {
+        "total_findings": 0,
+        "substring_matches": 0,
+        "offset_matches": 0,
+        "page_matches": 0
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_liab_01_positive_unlimited_liability",
+      "title": "Express Unlimited Liability Imposed on Vendor",
+      "category_focus": "unlimited_liability",
+      "difficulty": "standard",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "unlimited_liability",
+          "matched": true,
+          "predicted_severity": "critical",
+          "expected_severity": "critical",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_liab_02_negative_capped_liability",
+      "title": "Standard Commercial Aggregate Liability Cap (Clean)",
+      "category_focus": "unlimited_liability",
+      "difficulty": "standard",
+      "is_positive_case": false,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [],
+      "evidence_stats": {
+        "total_findings": 0,
+        "substring_matches": 0,
+        "offset_matches": 0,
+        "page_matches": 0
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_ind_01_broad_uncapped",
+      "title": "Broad Indemnification Expressly Excluded from Liability Caps",
+      "category_focus": "broad_indemnity",
+      "difficulty": "difficult",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "cross_clause_liability_indemnity_mismatch": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "cross_clause_liability_indemnity_mismatch",
+          "matched": false,
+          "predicted_severity": "high",
+          "expected_severity": null,
+          "severity_agrees": false,
+          "is_false_positive": false,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        },
+        {
+          "finding_type": "broad_indemnity",
+          "matched": false,
+          "predicted_severity": null,
+          "expected_severity": "critical",
+          "severity_agrees": false,
+          "is_false_negative": true,
+          "evidence_substring_valid": false,
+          "offset_valid": false,
+          "page_valid": false
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_ind_02_indemnity_subject_to_general_cap",
+      "title": "Broad Indemnification Bounded by General Liability Limitation",
+      "category_focus": "broad_indemnity",
+      "difficulty": "difficult",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "cross_clause_liability_indemnity_mismatch": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "cross_clause_liability_indemnity_mismatch",
+          "matched": false,
+          "predicted_severity": "medium",
+          "expected_severity": null,
+          "severity_agrees": false,
+          "is_false_positive": false,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        },
+        {
+          "finding_type": "broad_indemnity",
+          "matched": false,
+          "predicted_severity": null,
+          "expected_severity": "medium",
+          "severity_agrees": false,
+          "is_false_negative": true,
+          "evidence_substring_valid": false,
+          "offset_valid": false,
+          "page_valid": false
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_ind_03_indemnity_no_cap_in_provisions",
+      "title": "Broad Indemnification with No Applicable Cap Identified in Text",
+      "category_focus": "broad_indemnity",
+      "difficulty": "difficult",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "broad_indemnity",
+          "matched": true,
+          "predicted_severity": "high",
+          "expected_severity": "high",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_term_01_unilateral_termination_positive",
+      "title": "One-Sided Unilateral Termination Without Cause",
+      "category_focus": "unilateral_termination",
+      "difficulty": "standard",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "unilateral_termination",
+          "matched": true,
+          "predicted_severity": "medium",
+          "expected_severity": "medium",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_term_02_mutual_termination_negative",
+      "title": "Mutual Termination for Material Breach Only (Clean)",
+      "category_focus": "unilateral_termination",
+      "difficulty": "standard",
+      "is_positive_case": false,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [],
+      "evidence_stats": {
+        "total_findings": 0,
+        "substring_matches": 0,
+        "offset_matches": 0,
+        "page_matches": 0
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_ip_01_broad_ip_assignment_positive",
+      "title": "Overreaching Background IP Assignment in Contractor Agreement",
+      "category_focus": "ip_transfer",
+      "difficulty": "standard",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "contractor",
+        "predicted_primary": "contractor",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "ip_transfer",
+          "matched": true,
+          "predicted_severity": "high",
+          "expected_severity": "high",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_ip_02_standard_ip_carveout_negative",
+      "title": "Deliverable Assignment with Clear Pre-Existing IP Retention (Clean)",
+      "category_focus": "ip_transfer",
+      "difficulty": "difficult",
+      "is_positive_case": false,
+      "classification": {
+        "expected_primary": "contractor",
+        "predicted_primary": "contractor",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [],
+      "evidence_stats": {
+        "total_findings": 0,
+        "substring_matches": 0,
+        "offset_matches": 0,
+        "page_matches": 0
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_ret_01_indefinite_data_retention_positive",
+      "title": "Indefinite Data Retention Permitted Post-Termination",
+      "category_focus": "data_retention_risk",
+      "difficulty": "standard",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "data_retention_risk",
+          "matched": true,
+          "predicted_severity": "high",
+          "expected_severity": "high",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_ret_02_scheduled_data_destruction_negative",
+      "title": "Strict 30-Day Data Destruction Schedule (Clean)",
+      "category_focus": "data_retention_risk",
+      "difficulty": "standard",
+      "is_positive_case": false,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [],
+      "evidence_stats": {
+        "total_findings": 0,
+        "substring_matches": 0,
+        "offset_matches": 0,
+        "page_matches": 0
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_sec_01_missing_notification_positive",
+      "title": "Cloud Data Agreement Missing Incident Notification Clause",
+      "category_focus": "security_incident_notification",
+      "difficulty": "difficult",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "security_incident_notification",
+          "matched": true,
+          "predicted_severity": "high",
+          "expected_severity": "high",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_sec_02_obligation_without_deadline_positive",
+      "title": "Incident Notification Required 'Promptly' Without Defined Deadline",
+      "category_focus": "security_incident_notification",
+      "difficulty": "difficult",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "security_incident_notification",
+          "matched": true,
+          "predicted_severity": "medium",
+          "expected_severity": "medium",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_sec_03_defined_deadline_satisfactory",
+      "title": "Incident Notification with 48-Hour Express Deadline (Tier 3)",
+      "category_focus": "security_incident_notification",
+      "difficulty": "standard",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "security_incident_notification",
+          "matched": true,
+          "predicted_severity": "low",
+          "expected_severity": "low",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_law_01_indian_law_context_dependent",
+      "title": "Indian Law and Courts of Mumbai (Low Severity, Context-Dependent)",
+      "category_focus": "unfavorable_jurisdiction",
+      "difficulty": "difficult",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "unfavorable_jurisdiction",
+          "matched": true,
+          "predicted_severity": "low",
+          "expected_severity": "low",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_law_02_remote_offshore_forum_positive",
+      "title": "Unilateral Remote Offshore Forum Selection (Demonstrably Inconvenient)",
+      "category_focus": "unfavorable_jurisdiction",
+      "difficulty": "difficult",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "unfavorable_jurisdiction",
+          "matched": true,
+          "predicted_severity": "medium",
+          "expected_severity": "medium",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_edge_01_conflicting_provisions",
+      "title": "Conflicting Termination Provisions Across Clauses",
+      "category_focus": "unilateral_termination",
+      "difficulty": "difficult",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "unilateral_termination",
+          "matched": true,
+          "predicted_severity": "medium",
+          "expected_severity": "medium",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_edge_02_ocr_noisy_text",
+      "title": "OCR Scanning Artifacts in Indemnification Clause",
+      "category_focus": "broad_indemnity",
+      "difficulty": "ocr_noisy",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "broad_indemnity",
+          "matched": true,
+          "predicted_severity": "high",
+          "expected_severity": "high",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    },
+    {
+      "case_id": "eval_edge_03_external_agreement_reference",
+      "title": "Reference to External Terms of Service URL (Missing Local Cap)",
+      "category_focus": "broad_indemnity",
+      "difficulty": "difficult",
+      "is_positive_case": true,
+      "classification": {
+        "expected_primary": "service",
+        "predicted_primary": "service",
+        "primary_match": true,
+        "expected_secondary": [],
+        "predicted_secondary": [],
+        "secondary_match": true,
+        "is_neg_cls_test": false,
+        "neg_cls_passed": false
+      },
+      "category_counts": {
+        "auto_renewal_short_notice": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unlimited_liability": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "broad_indemnity": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 1,
+          "sev_mismatch": 0
+        },
+        "unilateral_termination": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "ip_transfer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "data_retention_risk": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "security_incident_notification": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "unfavorable_jurisdiction": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "automatic_price_increase": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "non_compete_overreach": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        },
+        "force_majeure_imbalance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "sev_match": 0,
+          "sev_mismatch": 0
+        }
+      },
+      "finding_matches": [
+        {
+          "finding_type": "broad_indemnity",
+          "matched": true,
+          "predicted_severity": "high",
+          "expected_severity": "high",
+          "severity_agrees": true,
+          "evidence_substring_valid": true,
+          "offset_valid": true,
+          "page_valid": true
+        }
+      ],
+      "evidence_stats": {
+        "total_findings": 1,
+        "substring_matches": 1,
+        "offset_matches": 1,
+        "page_matches": 1
+      },
+      "negative_guards_passed": true
+    }
+  ]
+}

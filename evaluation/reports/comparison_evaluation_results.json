@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "total_comparison_cases": 9,
+    "clause_alignment": {
+      "expected_total": 28,
+      "correct_matches": 28,
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1_score": 0.9333,
+      "reordered_expected": 2,
+      "reordered_detected": 2
+    },
+    "risk_change_detection": {
+      "expected_total": 6,
+      "matched_expected": 6,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1_score": 0.8571
+    }
+  },
+  "case_results": [
+    {
+      "comparison_id": "comp_01_auto_renewal_notice_extended",
+      "description": "Auto-renewal cancellation deadline extended from risky 15 days to standard 60 days",
+      "aligned_clauses_count": 4,
+      "risk_diffs_count": 2,
+      "expected_alignments_total": 4,
+      "expected_alignments_matched": 4,
+      "expected_risks_total": 1,
+      "expected_risks_matched": 1,
+      "risk_score_delta": -11.4
+    },
+    {
+      "comparison_id": "comp_02_unlimited_liability_capped",
+      "description": "Explicit unlimited liability replaced with a commercial $500,000 aggregate cap",
+      "aligned_clauses_count": 3,
+      "risk_diffs_count": 2,
+      "expected_alignments_total": 3,
+      "expected_alignments_matched": 3,
+      "expected_risks_total": 1,
+      "expected_risks_matched": 1,
+      "risk_score_delta": -38.0
+    },
+    {
+      "comparison_id": "comp_03_uncapped_indemnity_introduced",
+      "description": "General liability cap revised to introduce uncapped supplier indemnity obligations",
+      "aligned_clauses_count": 4,
+      "risk_diffs_count": 1,
+      "expected_alignments_total": 4,
+      "expected_alignments_matched": 4,
+      "expected_risks_total": 1,
+      "expected_risks_matched": 1,
+      "risk_score_delta": 28.1
+    },
+    {
+      "comparison_id": "comp_04_security_incident_notification_added",
+      "description": "Security incident reporting obligation newly added to a cloud hosting agreement",
+      "aligned_clauses_count": 5,
+      "risk_diffs_count": 1,
+      "expected_alignments_total": 1,
+      "expected_alignments_matched": 1,
+      "expected_risks_total": 1,
+      "expected_risks_matched": 1,
+      "risk_score_delta": 3.1
+    },
+    {
+      "comparison_id": "comp_05_reordered_and_renumbered_clauses",
+      "description": "Substantive clauses reordered and renumbered without text changes",
+      "aligned_clauses_count": 4,
+      "risk_diffs_count": 0,
+      "expected_alignments_total": 4,
+      "expected_alignments_matched": 4,
+      "expected_risks_total": 0,
+      "expected_risks_matched": 0,
+      "risk_score_delta": 0.0
+    },
+    {
+      "comparison_id": "comp_06_unilateral_short_termination_resolved",
+      "description": "Unilateral termination without cause replaced with bilateral cause-based termination",
+      "aligned_clauses_count": 3,
+      "risk_diffs_count": 1,
+      "expected_alignments_total": 3,
+      "expected_alignments_matched": 3,
+      "expected_risks_total": 1,
+      "expected_risks_matched": 1,
+      "risk_score_delta": -12.0
+    },
+    {
+      "comparison_id": "comp_07_discretionary_defense_to_broad_indemnity",
+      "description": "Discretionary defense option replaced with mandatory broad defense and hold harmless",
+      "aligned_clauses_count": 3,
+      "risk_diffs_count": 1,
+      "expected_alignments_total": 3,
+      "expected_alignments_matched": 3,
+      "expected_risks_total": 1,
+      "expected_risks_matched": 1,
+      "risk_score_delta": 25.0
+    },
+    {
+      "comparison_id": "comp_08_confidentiality_definition_expanded",
+      "description": "Confidential Information definition expanded from marked writing to all disclosed material",
+      "aligned_clauses_count": 3,
+      "risk_diffs_count": 0,
+      "expected_alignments_total": 3,
+      "expected_alignments_matched": 3,
+      "expected_risks_total": 0,
+      "expected_risks_matched": 0,
+      "risk_score_delta": 0.0
+    },
+    {
+      "comparison_id": "comp_09_liability_cap_carveout_added",
+      "description": "General liability cap amended with express carveouts for gross negligence and willful misconduct",
+      "aligned_clauses_count": 3,
+      "risk_diffs_count": 0,
+      "expected_alignments_total": 3,
+      "expected_alignments_matched": 3,
+      "expected_risks_total": 0,
+      "expected_risks_matched": 0,
+      "risk_score_delta": 0.0
+    }
+  ]
+}

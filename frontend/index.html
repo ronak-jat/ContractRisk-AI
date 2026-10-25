@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ContractRisk AI — Contract Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="ContractRisk AI home">
+        <span class="brand-mark">CR</span>
+        <span class="brand-copy"><strong>ContractRisk</strong><small>INTELLIGENCE PLATFORM</small></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span> Overview</button>
+        <button class="nav-item" data-page="documents"><span class="nav-icon">▤</span> Documents <span class="nav-count" id="nav-doc-count">0</span></button>
+        <button class="nav-item" data-page="audit"><span class="nav-icon">◈</span> Risk audit</button>
+        <button class="nav-item" data-page="compare"><span class="nav-icon">⇄</span> Version compare</button>
+        <button class="nav-item" data-page="ask"><span class="nav-icon">✳</span> Ask AI</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="secure-card"><span class="secure-icon">⌑</span><div><strong>Private workspace</strong><p>Contract files stay in your configured backend.</p></div><span class="secure-dot"></span></div>
+        <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span> Connection settings</button>
+        <div class="profile"><div class="avatar">R</div><div class="profile-copy"><strong>Workspace owner</strong><small>Local development</small></div><span class="profile-menu">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumbs"><span>Workspace</span><span class="crumb-slash">/</span><strong id="breadcrumb-current">Overview</strong></div>
+        <div class="top-actions"><span class="connection-pill"><i id="connection-dot"></i><span id="connection-label">Checking API</span></span><button class="icon-button" title="Notifications">♧</button><div class="avatar small">R</div></div>
+      </header>
+
+      <section class="page active-page" id="page-overview">
+        <div class="page-heading">
+          <div><div class="eyebrow">CONTRACT INTELLIGENCE</div><h1>Good to see you.</h1><p>Understand your contract risk before it becomes a problem.</p></div>
+          <button class="primary-btn" data-go="documents"><span>＋</span> Upload contract</button>
+        </div>
+        <div class="notice" id="api-notice"><span class="notice-symbol">i</span><div><strong>Connect your local API</strong><p>This dashboard is ready. Start FastAPI at <code>http://localhost:8000</code> to enable uploads and audits.</p></div><button class="notice-close" id="notice-close" aria-label="Dismiss">×</button></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Documents processed</span><span class="stat-icon blue">▤</span></div><div class="stat-number" id="stat-docs">0</div><div class="stat-foot"><span class="muted">Uploaded in this session</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Findings detected</span><span class="stat-icon amber">◈</span></div><div class="stat-number" id="stat-findings">—</div><div class="stat-foot"><span class="muted">Run an audit to see findings</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>High / critical risks</span><span class="stat-icon red">⚑</span></div><div class="stat-number" id="stat-high">—</div><div class="stat-foot"><span class="muted">Requires closer review</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>API status</span><span class="stat-icon green">⌁</span></div><div class="stat-number status-number" id="stat-api">Checking</div><div class="stat-foot"><span class="status-line"><i id="status-dot"></i><span id="status-copy">Checking connection</span></span></div></article>
+        </div>
+        <div class="content-grid">
+          <section class="panel recent-panel">
+            <div class="panel-heading"><div><h2>Recent documents</h2><p>Your latest contract uploads</p></div><button class="text-btn" data-go="documents">View all <span>→</span></button></div>
+            <div class="table-wrap"><table><thead><tr><th>DOCUMENT</th><th>STATUS</th><th>RISK SCORE</th><th></th></tr></thead><tbody id="recent-docs"><tr class="empty-row"><td colspan="4"><div class="empty-state"><span class="empty-icon">▤</span><strong>No documents yet</strong><p>Upload a PDF contract to begin your review.</p><button class="secondary-btn" data-go="documents">Upload first contract</button></div></td></tr></tbody></table></div>
+          </section>
+          <section class="panel action-panel"><div class="panel-heading"><div><h2>Quick actions</h2><p>Start your next review</p></div></div>
+            <button class="quick-action" data-go="documents"><span class="quick-icon lavender">↥</span><span><strong>Upload a contract</strong><small>Import a searchable PDF</small></span><span class="action-arrow">→</span></button>
+            <button class="quick-action" data-go="audit"><span class="quick-icon peach">◈</span><span><strong>Run a risk audit</strong><small>Find clauses that need attention</small></span><span class="action-arrow">→</span></button>
+            <button class="quick-action" data-go="compare"><span class="quick-icon mint">⇄</span><span><strong>Compare contract versions</strong><small>Spot added, removed, and modified risks</small></span><span class="action-arrow">→</span></button>
+            <button class="quick-action" data-go="ask"><span class="quick-icon mint">✳</span><span><strong>Ask your contract</strong><small>Get answers grounded in documents</small></span><span class="action-arrow">→</span></button>
+            <div class="tip-card"><span>✦</span><div><strong>Evidence first</strong><p>Always verify AI findings against the original contract before making legal decisions.</p></div></div>
+          </section>
+        </div>
+        <div class="footer-note">CONTRACTRISK AI <span>•</span> LOCAL DEVELOPMENT BUILD <span class="footer-right">AI-assisted review · Not legal advice</span></div>
+      </section>
+
+      <section class="page" id="page-documents">
+        <div class="page-heading"><div><div class="eyebrow">DOCUMENT MANAGEMENT</div><h1>Documents</h1><p>Upload contracts and keep your review files organized.</p></div></div>
+        <div class="upload-zone" id="drop-zone">
+          <div class="upload-symbol">↥</div><h2>Upload contract PDFs</h2><p>Drag and drop your PDF files here, or select files from your computer.</p>
+          <label class="primary-btn file-select">Choose PDF files<input type="file" id="file-input" accept=".pdf,application/pdf" multiple hidden></label>
+          <small>PDF only · Upload limits are enforced by your backend</small>
+          <div class="upload-progress hidden" id="upload-progress"><div class="spinner"></div><span id="upload-status">Uploading documents…</span></div>
+        </div>
+        <div class="panel document-panel"><div class="panel-heading"><div><h2>Document library</h2><p id="document-subtitle">Your uploaded documents will appear here.</p></div><div class="search-box"><span>⌕</span><input id="document-search" type="search" placeholder="Search documents"></div></div>
+          <div class="table-wrap"><table><thead><tr><th>DOCUMENT</th><th>DOCUMENT ID</th><th>STATUS</th><th>PAGE COUNT</th><th>ACTIONS</th></tr></thead><tbody id="document-list"><tr><td colspan="5"><div class="empty-state compact"><span class="empty-icon">▤</span><strong>Your library is empty</strong><p>Upload a PDF above to get started.</p></div></td></tr></tbody></table></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-audit">
+        <div class="page-heading"><div><div class="eyebrow">RISK ANALYSIS</div><h1>Risk audit</h1><p>Review risky clauses, supporting evidence, and recommended next steps.</p></div></div>
+        <div class="panel audit-setup"><div class="panel-heading"><div><h2>Configure an audit</h2><p>Select a processed document to analyze.</p></div><span class="mini-tag">PDF CONTRACT</span></div>
+          <div class="form-grid"><label class="field"><span>Contract document</span><select id="audit-document"><option value="">Upload a document first</option></select></label><label class="field"><span>Audit method</span><select id="audit-method"><option value="true">AI-assisted + rules</option><option value="false">Rule-based only</option></select></label></div>
+          <div class="form-actions"><span class="muted small-text">AI results should be reviewed by a qualified professional.</span><button class="primary-btn" id="run-audit">Run risk audit <span>→</span></button></div>
+          <div class="inline-error hidden" id="audit-error"></div>
+        </div>
+        <div class="results-heading"><div><h2>Audit results</h2><p id="audit-summary">Run an audit to view findings.</p></div><div class="risk-score-box hidden" id="risk-score-box"><span>RISK SCORE</span><strong id="risk-score">—</strong><small>out of 100</small></div></div>
+        <div id="classification-card" class="hidden"></div>
+        <div id="audit-results"><div class="panel empty-results"><span class="empty-icon">◈</span><h3>No audit results yet</h3><p>Select a contract above and run an audit to identify potential risks.</p></div></div>
+      </section>
+
+      <section class="page" id="page-compare">
+        <div class="page-heading"><div><div class="eyebrow">VERSION COMPARISON</div><h1>Compare contract versions</h1><p>Align clauses, inspect side-by-side textual modifications, and analyze risk shifts between draft versions.</p></div></div>
+        
+        <div class="panel compare-setup">
+          <div class="panel-heading"><div><h2>Configure version comparison</h2><p>Select an original contract and a revised draft from your library, or upload two PDF files.</p></div><span class="mini-tag">SIDE-BY-SIDE DIFF</span></div>
+          
+          <div class="compare-selector-grid">
+            <div class="compare-col-box">
+              <h3><span class="version-tag orig">ORIGINAL</span> Base Contract Version</h3>
+              <label class="field"><span>Select from library</span><select id="compare-orig-doc"><option value="">Select original document</option></select></label>
+              <div style="margin-top:10px;text-align:center"><small class="muted">— or upload new file —</small></div>
+              <input type="file" id="compare-orig-file" accept=".pdf,application/pdf" style="margin-top:6px;font-size:10px;width:100%">
+            </div>
+
+            <div class="compare-col-box">
+              <h3><span class="version-tag rev">REVISED</span> Updated Contract Draft</h3>
+              <label class="field"><span>Select from library</span><select id="compare-rev-doc"><option value="">Select revised document</option></select></label>
+              <div style="margin-top:10px;text-align:center"><small class="muted">— or upload new file —</small></div>
+              <input type="file" id="compare-rev-file" accept=".pdf,application/pdf" style="margin-top:6px;font-size:10px;width:100%">
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <label style="display:flex;align-items:center;gap:6px;font-size:11px;color:#55657e"><input type="checkbox" id="compare-use-llm"> <span>Enable LLM enhancement (default: deterministic rules)</span></label>
+            <button class="primary-btn" id="run-compare">Compare versions <span>⇄</span></button>
+          </div>
+          <div class="inline-error hidden" id="compare-error"></div>
+        </div>
+
+        <div id="compare-results-container" class="hidden">
+          <div class="results-heading"><div><h2>Comparison summary & risk shift</h2><p id="compare-summary-meta">Analyzed clause alignment and risk transitions.</p></div></div>
+          
+          <div class="compare-summary-grid" id="compare-summary-cards">
+            <!-- Dynamic metric cards rendered here -->
+          </div>
+
+          <div class="results-heading" style="margin-top:20px"><div><h2>Risk findings transition</h2><p>Identifies newly introduced exposures, resolved liabilities, and calibrated severity changes.</p></div></div>
+          <div class="compare-filter-bar" id="risk-diff-filters">
+            <button class="filter-btn active" data-rfilter="all">All risks (<span id="cnt-r-all">0</span>)</button>
+            <button class="filter-btn" data-rfilter="introduced">Newly introduced (<span id="cnt-r-intro">0</span>)</button>
+            <button class="filter-btn" data-rfilter="removed">Resolved / removed (<span id="cnt-r-rem">0</span>)</button>
+            <button class="filter-btn" data-rfilter="modified_severity">Severity changed (<span id="cnt-r-mod">0</span>)</button>
+            <button class="filter-btn" data-rfilter="unchanged">Unchanged (<span id="cnt-r-unch">0</span>)</button>
+          </div>
+          <div id="risk-diffs-list"></div>
+
+          <div class="results-heading" style="margin-top:28px"><div><h2>Side-by-side clause alignment</h2><p>Inspect clauses side-by-side with exact page numbers and highlighted substantive changes.</p></div></div>
+          <div class="compare-filter-bar" id="clause-align-filters">
+            <button class="filter-btn active" data-cfilter="all">All clauses (<span id="cnt-c-all">0</span>)</button>
+            <button class="filter-btn" data-cfilter="modified">Modified (<span id="cnt-c-mod">0</span>)</button>
+            <button class="filter-btn" data-cfilter="added">Added (<span id="cnt-c-add">0</span>)</button>
+            <button class="filter-btn" data-cfilter="removed">Removed (<span id="cnt-c-rem">0</span>)</button>
+            <button class="filter-btn" data-cfilter="reordered">Reordered / Renumbered (<span id="cnt-c-reord">0</span>)</button>
+            <button class="filter-btn" data-cfilter="unchanged">Unchanged (<span id="cnt-c-unch">0</span>)</button>
+          </div>
+          <div id="clause-alignments-list"></div>
+        </div>
+
+        <div id="compare-empty" class="panel empty-results">
+          <span class="empty-icon">⇄</span>
+          <h3>No version comparison yet</h3>
+          <p>Select two contract versions above and click "Compare versions" to inspect changes and risk diffs.</p>
+        </div>
+      </section>
+
+      <section class="page" id="page-ask">
+        <div class="page-heading"><div><div class="eyebrow">CONTRACT Q&A</div><h1>Ask AI</h1><p>Ask questions and inspect the evidence behind each answer.</p></div></div>
+        <div class="chat-layout">
+          <div class="panel chat-panel"><div class="chat-header"><div class="ai-avatar">✳</div><div><strong>Contract assistant</strong><small><i></i> Ready to help with your documents</small></div><span class="mini-tag">RAG Q&A</span></div>
+            <div class="chat-messages" id="chat-messages"><div class="assistant-message"><div class="message-avatar">✳</div><div class="message-content"><strong>How can I help you review this contract?</strong><p>Try asking about termination rights, renewal periods, liability limits, indemnification, or payment terms. Answers depend on the documents indexed by your backend.</p><div class="suggestions"><button data-question="What are the termination conditions?">Termination conditions</button><button data-question="Is there a limitation of liability clause?">Liability limits</button><button data-question="What are the payment terms?">Payment terms</button></div></div></div></div>
+            <form id="ask-form" class="chat-input-area"><label class="field chat-select"><span class="sr-only">Document scope</span><select id="ask-document"><option value="">All indexed documents</option></select></label><div class="message-input-wrap"><textarea id="question-input" rows="1" placeholder="Ask a question about your contract…" required></textarea><button class="send-btn" type="submit" aria-label="Send question">↑</button></div><small>AI can make mistakes. Verify answers against cited contract text.</small></form>
+          </div>
+          <aside class="panel ask-side"><span class="side-illustration">⌕</span><h3>Ask with confidence</h3><p>Good contract questions are specific. Ask about a clause, obligation, deadline, or risk.</p><div class="example-question"><span>01</span><p>Can either party terminate without cause?</p></div><div class="example-question"><span>02</span><p>How much notice is required for renewal?</p></div><div class="example-question"><span>03</span><p>Which party bears data breach liability?</p></div><div class="evidence-note"><strong>Evidence-backed answers</strong><p>When supported by the backend, responses should include source text and document references.</p></div></aside>
+        </div>
+      </section>
+
+      <section class="page" id="page-settings">
+        <div class="page-heading"><div><div class="eyebrow">PREFERENCES</div><h1>Connection settings</h1><p>Configure how this frontend connects to your local API.</p></div></div>
+        <div class="panel settings-panel"><h2>Backend connection</h2><p class="muted">Your FastAPI server currently runs locally on port 8000.</p><label class="field"><span>API base URL</span><input id="api-url" type="url" value="http://localhost:8000/api/v1" placeholder="http://localhost:8000/api/v1"></label><div class="settings-actions"><button class="secondary-btn" id="test-connection">Test connection</button><button class="primary-btn" id="save-settings">Save settings</button></div><div id="settings-message" class="settings-message" aria-live="polite"></div><div class="settings-help"><strong>API routes used by this frontend</strong><ul><li><code>POST /ingest</code> — upload PDFs</li><li><code>GET /documents/{id}</code> — document status</li><li><code>POST /audit</code> — audit a contract</li><li><code>POST /ask</code> — ask a question (request schema may need adjustment)</li></ul><p>Some routes may need small adjustments after we inspect your backend schemas. No API keys are stored in the frontend.</p></div></div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

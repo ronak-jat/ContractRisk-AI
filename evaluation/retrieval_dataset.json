@@ -1,0 +1,74 @@
+[
+  {
+    "query_id": "ret_01_exact_indemnity_cap_exclusion",
+    "query": "Supplier indemnity obligations under Section 8 shall not be subject to any liability cap",
+    "query_type": "keyword",
+    "description": "Exact keyword query for uncapped indemnification carveout",
+    "document_id": "doc_ret_01",
+    "contract_text": "--- Page 1 ---\nMASTER SERVICES AGREEMENT\nSection 1. Definitions. As used in this Agreement, the following terms have designated meanings.\nSection 2. Scope of Services. Provider shall perform development and cloud consulting.\nSection 8. Indemnification. Supplier agrees to defend, indemnify, and hold harmless Customer against any and all claims, losses, and damages.\nSection 9. Limitation of Liability. Total aggregate liability is capped at $50,000; provided, however, that Supplier's indemnity obligations under Section 8 shall not be subject to any liability cap.\nSection 10. Governing Law. This agreement is governed by the laws of Delaware.",
+    "target_substring": "Supplier's indemnity obligations under Section 8 shall not be subject to any liability cap"
+  },
+  {
+    "query_id": "ret_02_paraphrase_security_incident",
+    "query": "How quickly must a data breach or cybersecurity attack be reported?",
+    "query_type": "paraphrase",
+    "description": "Semantic paraphrase inquiry for security incident response deadline",
+    "document_id": "doc_ret_02",
+    "contract_text": "--- Page 1 ---\nCLOUD HOSTING AND SECURITY ADDENDUM\n1. Hosting Scope. Provider operates multi-tenant server infrastructure in North America.\n2. Security Standards. Provider maintains SOC 2 Type II compliance.\nSection 8. Incident Notification. Provider shall notify Customer in writing within 48 hours of discovering any confirmed security incident or unauthorized access to customer data.\nSection 9. Business Continuity. Data backups are performed daily with 4-hour RPO.\nSection 10. Audit Rights. Customer may conduct annual third-party security audits.",
+    "target_substring": "within 48 hours of discovering any confirmed security incident"
+  },
+  {
+    "query_id": "ret_03_exact_notice_days_cancellation",
+    "query": "written notice of cancellation at least fifteen (15) days prior to expiration",
+    "query_type": "keyword",
+    "description": "Exact keyword query for auto-renewal cancellation window",
+    "document_id": "doc_ret_03",
+    "contract_text": "--- Page 1 ---\nSUBSCRIPTION AGREEMENT\n1. Services. Vendor provides enterprise API access.\n2. Invoicing. Payments are due net 30.\nSection 4. Term and Renewal. This Agreement shall automatically renew for successive one-year terms unless either party gives written notice of cancellation at least fifteen (15) days prior to the expiration of the then-current term.\nSection 5. Termination for Cause. Either party may terminate upon material breach with 30 days notice to cure.\nSection 6. Intellectual Property. All platform IP remains the exclusive property of Vendor.",
+    "target_substring": "written notice of cancellation at least fifteen (15) days"
+  },
+  {
+    "query_id": "ret_04_paraphrase_data_deletion",
+    "query": "What happens to customer personal records following contract termination?",
+    "query_type": "paraphrase",
+    "description": "Semantic paraphrase question for post-termination data disposal",
+    "document_id": "doc_ret_04",
+    "contract_text": "--- Page 1 ---\nDATA PROCESSING ADDENDUM\n1. Scope. This Addendum applies to personal data processed by Processor on behalf of Controller.\n2. Confidentiality. Processor personnel are subject to binding confidentiality agreements.\nSection 7. Deletion of Data. Within thirty (30) days following termination, Vendor shall permanently delete and certify destruction of all customer personal data from all production and backup systems.\nSection 8. Sub-processors. Processor shall give 30 days notice before engaging new sub-processors.",
+    "target_substring": "permanently delete and certify destruction of all customer personal data"
+  },
+  {
+    "query_id": "ret_05_clause_lookup_ip_ownership",
+    "query": "Who owns custom deliverables and background code libraries?",
+    "query_type": "clause_lookup",
+    "description": "Clause inquiry for work product deliverable ownership and background IP carveout",
+    "document_id": "doc_ret_05",
+    "contract_text": "--- Page 1 ---\nPROFESSIONAL SERVICES CONTRACT\nSection 1. Engagement. Consultant will provide software development services.\nSection 2. Fees and Invoicing. Hourly billing at standard commercial rates.\nSection 5. Work Product and Intellectual Property. Customer owns all deliverables created specifically for Customer. Provider grants Customer a non-exclusive license to use Provider's pre-existing code libraries embedded in deliverables solely for operating the software.\nSection 6. Warranties. Consultant warrants services will be performed in a professional manner.\nSection 7. Non-solicitation. Neither party shall solicit employees for 12 months.",
+    "target_substring": "Customer owns all deliverables created specifically for Customer"
+  },
+  {
+    "query_id": "ret_06_exact_arbitration_seat",
+    "query": "arbitration administered by the Singapore International Arbitration Centre",
+    "query_type": "keyword",
+    "description": "Exact clause keyword match for international arbitration seat",
+    "document_id": "doc_ret_06",
+    "contract_text": "--- Page 1 ---\nCROSS-BORDER DISTRIBUTION AGREEMENT\nSection 1. Products. Distributor will distribute products in the territory.\nSection 2. Minimum Orders. Annual volume commitments as specified in Exhibit A.\nSection 14. Dispute Resolution. Any dispute arising out of this contract shall be submitted to arbitration administered by the Singapore International Arbitration Centre (SIAC) in accordance with its rules.\nSection 15. Force Majeure. Neither party liable for events beyond reasonable control.",
+    "target_substring": "arbitration administered by the Singapore International Arbitration Centre"
+  },
+  {
+    "query_id": "ret_07_paraphrase_termination_convenience",
+    "query": "Can either company cancel this agreement early without cause?",
+    "query_type": "paraphrase",
+    "description": "Semantic query regarding unilateral termination for convenience",
+    "document_id": "doc_ret_07",
+    "contract_text": "--- Page 1 ---\nMANAGED INFRASTRUCTURE SERVICES AGREEMENT\nSection 1. Infrastructure Scope. Data center space and power delivery.\nSection 2. Service Level Targets. 99.95% power and network uptime commitments.\nSection 6. Termination for Convenience. Either party may terminate this agreement at any time without cause upon sixty (60) days prior written notice to the other party.\nSection 7. Effect of Termination. Outstanding fees accrued prior to termination remain payable.",
+    "target_substring": "terminate this agreement at any time without cause upon sixty (60) days"
+  },
+  {
+    "query_id": "ret_08_clause_lookup_price_escalation",
+    "query": "annual price increases and fee escalation caps",
+    "query_type": "clause_lookup",
+    "description": "Lookup query for fee increase mechanisms and caps",
+    "document_id": "doc_ret_08",
+    "contract_text": "--- Page 1 ---\nSOFTWARE AS A SERVICE AGREEMENT\nSection 1. Platform Subscription. Enterprise subscription with unlimited admin seats.\nSection 2. Support. 24/7 technical assistance for severity 1 tickets.\nSection 5. Fees and Price Adjustments. Vendor may increase fees automatically upon annual renewal, provided that annual price increases shall not exceed 5% or the Consumer Price Index (CPI), whichever is lower.\nSection 6. Taxes. Fees exclude applicable sales and use taxes.",
+    "target_substring": "annual price increases shall not exceed 5%"
+  }
+]

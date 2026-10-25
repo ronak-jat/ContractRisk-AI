@@ -1,0 +1,639 @@
+{
+  "summary": {
+    "bm25": {
+      "total_queries": 8,
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "precision@1": 1.0,
+      "precision@3": 0.3333,
+      "precision@5": 0.2,
+      "by_query_type": {
+        "keyword": {
+          "count": 3,
+          "mrr": 1.0,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0
+        },
+        "paraphrase": {
+          "count": 3,
+          "mrr": 1.0,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0
+        },
+        "clause_lookup": {
+          "count": 2,
+          "mrr": 1.0,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0
+        }
+      }
+    },
+    "dense": {
+      "total_queries": 8,
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "precision@1": 1.0,
+      "precision@3": 0.3333,
+      "precision@5": 0.2,
+      "by_query_type": {
+        "keyword": {
+          "count": 3,
+          "mrr": 1.0,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0
+        },
+        "paraphrase": {
+          "count": 3,
+          "mrr": 1.0,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0
+        },
+        "clause_lookup": {
+          "count": 2,
+          "mrr": 1.0,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0
+        }
+      }
+    },
+    "hybrid": {
+      "total_queries": 8,
+      "mrr": 1.0,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "precision@1": 1.0,
+      "precision@3": 0.3333,
+      "precision@5": 0.2,
+      "by_query_type": {
+        "keyword": {
+          "count": 3,
+          "mrr": 1.0,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0
+        },
+        "paraphrase": {
+          "count": 3,
+          "mrr": 1.0,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0
+        },
+        "clause_lookup": {
+          "count": 2,
+          "mrr": 1.0,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0
+        }
+      }
+    }
+  },
+  "details": {
+    "bm25": [
+      {
+        "query_id": "ret_01_exact_indemnity_cap_exclusion",
+        "query": "Supplier indemnity obligations under Section 8 shall not be subject to any liability cap",
+        "query_type": "keyword",
+        "document_id": "doc_ret_01",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "bm25"
+        ]
+      },
+      {
+        "query_id": "ret_02_paraphrase_security_incident",
+        "query": "How quickly must a data breach or cybersecurity attack be reported?",
+        "query_type": "paraphrase",
+        "document_id": "doc_ret_02",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "bm25"
+        ]
+      },
+      {
+        "query_id": "ret_03_exact_notice_days_cancellation",
+        "query": "written notice of cancellation at least fifteen (15) days prior to expiration",
+        "query_type": "keyword",
+        "document_id": "doc_ret_03",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "bm25"
+        ]
+      },
+      {
+        "query_id": "ret_04_paraphrase_data_deletion",
+        "query": "What happens to customer personal records following contract termination?",
+        "query_type": "paraphrase",
+        "document_id": "doc_ret_04",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "bm25"
+        ]
+      },
+      {
+        "query_id": "ret_05_clause_lookup_ip_ownership",
+        "query": "Who owns custom deliverables and background code libraries?",
+        "query_type": "clause_lookup",
+        "document_id": "doc_ret_05",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "bm25"
+        ]
+      },
+      {
+        "query_id": "ret_06_exact_arbitration_seat",
+        "query": "arbitration administered by the Singapore International Arbitration Centre",
+        "query_type": "keyword",
+        "document_id": "doc_ret_06",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "bm25"
+        ]
+      },
+      {
+        "query_id": "ret_07_paraphrase_termination_convenience",
+        "query": "Can either company cancel this agreement early without cause?",
+        "query_type": "paraphrase",
+        "document_id": "doc_ret_07",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "bm25"
+        ]
+      },
+      {
+        "query_id": "ret_08_clause_lookup_price_escalation",
+        "query": "annual price increases and fee escalation caps",
+        "query_type": "clause_lookup",
+        "document_id": "doc_ret_08",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "bm25"
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "query_id": "ret_01_exact_indemnity_cap_exclusion",
+        "query": "Supplier indemnity obligations under Section 8 shall not be subject to any liability cap",
+        "query_type": "keyword",
+        "document_id": "doc_ret_01",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "dense"
+        ]
+      },
+      {
+        "query_id": "ret_02_paraphrase_security_incident",
+        "query": "How quickly must a data breach or cybersecurity attack be reported?",
+        "query_type": "paraphrase",
+        "document_id": "doc_ret_02",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "dense"
+        ]
+      },
+      {
+        "query_id": "ret_03_exact_notice_days_cancellation",
+        "query": "written notice of cancellation at least fifteen (15) days prior to expiration",
+        "query_type": "keyword",
+        "document_id": "doc_ret_03",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "dense"
+        ]
+      },
+      {
+        "query_id": "ret_04_paraphrase_data_deletion",
+        "query": "What happens to customer personal records following contract termination?",
+        "query_type": "paraphrase",
+        "document_id": "doc_ret_04",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "dense"
+        ]
+      },
+      {
+        "query_id": "ret_05_clause_lookup_ip_ownership",
+        "query": "Who owns custom deliverables and background code libraries?",
+        "query_type": "clause_lookup",
+        "document_id": "doc_ret_05",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "dense"
+        ]
+      },
+      {
+        "query_id": "ret_06_exact_arbitration_seat",
+        "query": "arbitration administered by the Singapore International Arbitration Centre",
+        "query_type": "keyword",
+        "document_id": "doc_ret_06",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "dense"
+        ]
+      },
+      {
+        "query_id": "ret_07_paraphrase_termination_convenience",
+        "query": "Can either company cancel this agreement early without cause?",
+        "query_type": "paraphrase",
+        "document_id": "doc_ret_07",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "dense"
+        ]
+      },
+      {
+        "query_id": "ret_08_clause_lookup_price_escalation",
+        "query": "annual price increases and fee escalation caps",
+        "query_type": "clause_lookup",
+        "document_id": "doc_ret_08",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "dense"
+        ]
+      }
+    ],
+    "hybrid": [
+      {
+        "query_id": "ret_01_exact_indemnity_cap_exclusion",
+        "query": "Supplier indemnity obligations under Section 8 shall not be subject to any liability cap",
+        "query_type": "keyword",
+        "document_id": "doc_ret_01",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "both"
+        ]
+      },
+      {
+        "query_id": "ret_02_paraphrase_security_incident",
+        "query": "How quickly must a data breach or cybersecurity attack be reported?",
+        "query_type": "paraphrase",
+        "document_id": "doc_ret_02",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "both"
+        ]
+      },
+      {
+        "query_id": "ret_03_exact_notice_days_cancellation",
+        "query": "written notice of cancellation at least fifteen (15) days prior to expiration",
+        "query_type": "keyword",
+        "document_id": "doc_ret_03",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "both"
+        ]
+      },
+      {
+        "query_id": "ret_04_paraphrase_data_deletion",
+        "query": "What happens to customer personal records following contract termination?",
+        "query_type": "paraphrase",
+        "document_id": "doc_ret_04",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "both"
+        ]
+      },
+      {
+        "query_id": "ret_05_clause_lookup_ip_ownership",
+        "query": "Who owns custom deliverables and background code libraries?",
+        "query_type": "clause_lookup",
+        "document_id": "doc_ret_05",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "both"
+        ]
+      },
+      {
+        "query_id": "ret_06_exact_arbitration_seat",
+        "query": "arbitration administered by the Singapore International Arbitration Centre",
+        "query_type": "keyword",
+        "document_id": "doc_ret_06",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "both"
+        ]
+      },
+      {
+        "query_id": "ret_07_paraphrase_termination_convenience",
+        "query": "Can either company cancel this agreement early without cause?",
+        "query_type": "paraphrase",
+        "document_id": "doc_ret_07",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "both"
+        ]
+      },
+      {
+        "query_id": "ret_08_clause_lookup_price_escalation",
+        "query": "annual price increases and fee escalation caps",
+        "query_type": "clause_lookup",
+        "document_id": "doc_ret_08",
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "recalls": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "precisions": {
+          "1": 1.0,
+          "3": 0.3333333333333333,
+          "5": 0.2
+        },
+        "retrieved_count": 1,
+        "top_chunk_sources": [
+          "both"
+        ]
+      }
+    ]
+  }
+}
